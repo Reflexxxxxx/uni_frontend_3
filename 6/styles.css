@@ -1,0 +1,61 @@
+:root {
+    color-scheme: light;
+    --color-main: #cfd5e5;
+    --color-button-hover: #eef3ff;
+    --color-button: #ccd3e5;
+    --color-red: #b00020;
+    --color-black: #212529;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--color-black);
+}
+
+.strike {
+    text-decoration: line-through;
+}
+
+.sale {
+    color: var(--color-red);
+    font-weight: bold;
+}
+
+.task12-theorem-title {
+    display: inline;
+}
+
+.task12-info {
+    margin-top: 12px;
+    width: 100%;
+    text-align: left;
+}
+
+
+.output {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid var(--color-main);
+    border-radius: 8px;
+    text-align: right;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+button {
+    padding: 12px;
+    border: 1px solid var(--color-button);
+    background: var(--color-main);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--color-button-hover);
+}
